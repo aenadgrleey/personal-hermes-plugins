@@ -1,0 +1,9 @@
+name: telegram_admin
+version: 1.0.0
+description: "Telegram admin tools via MTProto — delete any message, restrict users, promote/demote admins. Requires a Telegram user session string."
+author: aenadgrleey
+kind: standalone
+provides_tools:
+  - telegram_delete_messages
+  - telegram_restrict_user
+  - telegram_promote_member
